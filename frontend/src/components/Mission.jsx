@@ -22,7 +22,7 @@ export const Mission = () => {
   ];
 
   return (
-    <section id="mission" className="py-24 px-4 sm:px-6 lg:px-8 bg-white">
+    <section id="mission" className="py-24 px-4 sm:px-6 lg:px-8 bg-[#FAF8F6]">
       <div className="max-w-7xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-16">
@@ -38,7 +38,7 @@ export const Mission = () => {
 
         {/* The Problem */}
         <div className="mb-16">
-          <Card className="p-8 sm:p-12 bg-gradient-to-br from-slate-50 to-red-50/20 border-2 border-slate-200 shadow-lg">
+          <Card className="p-8 sm:p-12 bg-white border-2 border-slate-200 shadow-lg">
             <div className="max-w-4xl mx-auto">
               <h3 className="text-2xl sm:text-3xl font-bold text-slate-900 mb-6 text-center">
                 The Problem We're Solving

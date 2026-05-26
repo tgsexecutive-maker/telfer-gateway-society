@@ -35,7 +35,7 @@ export const Industries = () => {
   ];
 
   return (
-    <section id="industries" className="py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-slate-50 via-white to-slate-50">
+    <section id="industries" className="py-24 px-4 sm:px-6 lg:px-8 bg-white">
       <div className="max-w-7xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-16">
@@ -88,11 +88,11 @@ export const Industries = () => {
 
         {/* Call to Action */}
         <div className="text-center">
-          <Card className="inline-block p-8 bg-white border-2 border-[#8B1538]/20 shadow-lg">
-            <p className="text-lg text-slate-700 mb-4">
-              <span className="font-bold text-[#8B1538]">Over 30 industry partners</span> across engineering, science, and law sectors.
+          <Card className="inline-block p-8 bg-gradient-to-r from-[#8B1538] to-[#6B1028] border-0 shadow-xl text-white">
+            <p className="text-lg mb-4">
+              <span className="font-bold">Over 30 industry partners</span> across engineering, science, and law sectors.
             </p>
-            <p className="text-slate-600">
+            <p className="text-white/90">
               We're expanding our network every month. Join us to access opportunities you won't find anywhere else.
             </p>
           </Card>

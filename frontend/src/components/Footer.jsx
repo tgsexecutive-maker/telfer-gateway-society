@@ -10,21 +10,21 @@ export const Footer = () => {
   };
 
   return (
-    <footer className="bg-slate-900 text-white py-12 px-4 sm:px-6 lg:px-8">
+    <footer className="bg-gradient-to-br from-[#8B1538] to-[#6B1028] text-white py-12 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
         <div className="grid md:grid-cols-4 gap-8 mb-8">
           {/* Logo and Description */}
           <div className="md:col-span-2">
             <img
-              src="https://customer-assets.emergentagent.com/job_telfer-bridge/artifacts/mrhj3qcm_tgs-dark.png"
+              src="https://customer-assets.emergentagent.com/job_telfer-bridge/artifacts/8ou8i6z4_tgs-red.png"
               alt="TGS Logo"
               className="h-12 w-auto mb-4 brightness-0 invert"
             />
-            <p className="text-slate-300 leading-relaxed mb-4">
+            <p className="text-white/80 leading-relaxed mb-4">
               Connecting Telfer students with industries beyond traditional business sectors. 
               Engineering. Science. Law. Your business degree opens more doors than you think.
             </p>
-            <p className="text-sm text-slate-400">
+            <p className="text-sm text-white/60">
               University of Ottawa | Telfer School of Management
             </p>
           </div>
@@ -36,7 +36,7 @@ export const Footer = () => {
               <li>
                 <button
                   onClick={() => scrollToSection('mission')}
-                  className="text-slate-300 hover:text-white transition-colors"
+                  className="text-white/80 hover:text-white transition-colors"
                 >
                   Mission
                 </button>
@@ -44,7 +44,7 @@ export const Footer = () => {
               <li>
                 <button
                   onClick={() => scrollToSection('industries')}
-                  className="text-slate-300 hover:text-white transition-colors"
+                  className="text-white/80 hover:text-white transition-colors"
                 >
                   Industries
                 </button>
@@ -52,7 +52,7 @@ export const Footer = () => {
               <li>
                 <button
                   onClick={() => scrollToSection('events')}
-                  className="text-slate-300 hover:text-white transition-colors"
+                  className="text-white/80 hover:text-white transition-colors"
                 >
                   Events
                 </button>
@@ -60,7 +60,7 @@ export const Footer = () => {
               <li>
                 <button
                   onClick={() => scrollToSection('contact')}
-                  className="text-slate-300 hover:text-white transition-colors"
+                  className="text-white/80 hover:text-white transition-colors"
                 >
                   Contact
                 </button>
@@ -75,7 +75,7 @@ export const Footer = () => {
               <li>
                 <a
                   href="mailto:info@tgsociety.ca"
-                  className="text-slate-300 hover:text-white transition-colors"
+                  className="text-white/80 hover:text-white transition-colors"
                 >
                   Email
                 </a>
@@ -85,7 +85,7 @@ export const Footer = () => {
                   href="https://instagram.com/tgsociety"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-slate-300 hover:text-white transition-colors"
+                  className="text-white/80 hover:text-white transition-colors"
                 >
                   Instagram
                 </a>
@@ -95,7 +95,7 @@ export const Footer = () => {
                   href="https://linkedin.com/company/tgsociety"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-slate-300 hover:text-white transition-colors"
+                  className="text-white/80 hover:text-white transition-colors"
                 >
                   LinkedIn
                 </a>
@@ -105,12 +105,12 @@ export const Footer = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="border-t border-slate-700 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
-          <p className="text-slate-400 text-sm">
+        <div className="border-t border-white/20 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+          <p className="text-white/60 text-sm">
             © {new Date().getFullYear()} Telfer Gateway Society. All rights reserved.
           </p>
-          <p className="text-slate-400 text-sm flex items-center gap-2">
-            Built with <Heart className="h-4 w-4 text-[#8B1538] fill-current" /> for Telfer students
+          <p className="text-white/60 text-sm flex items-center gap-2">
+            Built with <Heart className="h-4 w-4 text-white fill-current" /> for Telfer students
           </p>
         </div>
       </div>

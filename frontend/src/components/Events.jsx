@@ -28,7 +28,7 @@ export const Events = () => {
   };
 
   return (
-    <section id="events" className="py-24 px-4 sm:px-6 lg:px-8 bg-white">
+    <section id="events" className="py-24 px-4 sm:px-6 lg:px-8 bg-[#FAF8F6]">
       <div className="max-w-7xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-16">
@@ -126,11 +126,11 @@ export const Events = () => {
 
         {/* CTA Section */}
         <div className="text-center">
-          <Card className="inline-block p-8 sm:p-10 bg-gradient-to-br from-slate-50 to-red-50/30 border-2 border-[#8B1538]/20 shadow-lg max-w-3xl">
-            <h3 className="text-2xl sm:text-3xl font-bold text-slate-900 mb-4">
+          <Card className="inline-block p-8 sm:p-10 bg-gradient-to-br from-[#8B1538] to-[#6B1028] border-0 shadow-lg max-w-3xl text-white">
+            <h3 className="text-2xl sm:text-3xl font-bold mb-4">
               Want to Stay Updated?
             </h3>
-            <p className="text-lg text-slate-600 mb-6">
+            <p className="text-lg text-white/90 mb-6">
               Get notified about upcoming events, networking opportunities, and exclusive industry connections.
             </p>
             <Button
@@ -139,7 +139,7 @@ export const Events = () => {
                 if (element) element.scrollIntoView({ behavior: 'smooth' });
               }}
               size="lg"
-              className="bg-[#8B1538] hover:bg-[#6B1028] text-white px-8 py-6 text-lg font-semibold shadow-md hover:shadow-xl transition-all duration-300 transform hover:scale-105 group"
+              className="bg-white text-[#8B1538] hover:bg-slate-50 px-8 py-6 text-lg font-semibold shadow-md hover:shadow-xl transition-all duration-300 transform hover:scale-105 group"
             >
               Join Our Community
               <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
