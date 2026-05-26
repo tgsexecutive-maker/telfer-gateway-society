@@ -37,7 +37,7 @@ export const Header = () => {
             <img
               src="https://customer-assets.emergentagent.com/job_telfer-bridge/artifacts/mrhj3qcm_tgs-dark.png"
               alt="TGS Logo"
-              className="h-10 sm:h-12 w-auto object-contain"
+              className="h-10 sm:h-12 w-auto object-contain mix-blend-multiply"
             />
           </div>
 
