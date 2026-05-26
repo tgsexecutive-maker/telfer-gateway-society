@@ -43,7 +43,7 @@ export const Industries = () => {
             Industries We Connect
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">
-            We focus on three key sectors where business skills create the most impact—
+            Telfer Gateway Society focuses on three key sectors where business skills create the most impact—
             and where Telfer students are rarely exposed.
           </p>
         </div>
@@ -90,7 +90,7 @@ export const Industries = () => {
         <div className="text-center">
           <Card className="inline-block p-8 bg-gradient-to-r from-[#8B1538] to-[#6B1028] border-0 shadow-xl text-white">
             <p className="text-lg mb-4">
-              <span className="font-bold">Over 30 industry partners</span> across engineering, science, and law sectors.
+              <span className="font-bold">Telfer Gateway Society has over 30 industry partners</span> across engineering, science, and law sectors.
             </p>
             <p className="text-white/90">
               We're expanding our network every month. Join us to access opportunities you won't find anywhere else.

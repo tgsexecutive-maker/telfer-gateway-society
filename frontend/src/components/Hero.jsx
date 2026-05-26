@@ -34,7 +34,7 @@ export const Hero = () => {
           {/* Subheading */}
           <p className="text-xl sm:text-2xl text-white/90 mb-8 max-w-4xl mx-auto leading-relaxed">
             Most Telfer clubs point you toward consulting, accounting, and finance firms. 
-            <span className="font-semibold text-white"> TGS closes that gap</span>, 
+            <span className="font-semibold text-white"> Telfer Gateway Society closes that gap</span>, 
             bringing you face-to-face with industries and recruiters you never knew were looking for you.
           </p>
 

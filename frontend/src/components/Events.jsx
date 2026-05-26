@@ -36,7 +36,7 @@ export const Events = () => {
             Upcoming Events
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">
-            Join us for networking events, panels, and workshops that connect you with 
+            Join Telfer Gateway Society for networking events, panels, and workshops that connect you with 
             industries beyond traditional business sectors.
           </p>
         </div>
@@ -131,7 +131,7 @@ export const Events = () => {
               Want to Stay Updated?
             </h3>
             <p className="text-lg text-white/90 mb-6">
-              Get notified about upcoming events, networking opportunities, and exclusive industry connections.
+              Get notified about upcoming Telfer Gateway Society events, networking opportunities, and exclusive industry connections.
             </p>
             <Button
               onClick={() => {

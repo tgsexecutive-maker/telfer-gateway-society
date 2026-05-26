@@ -59,7 +59,7 @@ export const Contact = () => {
             Get Involved
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">
-            Ready to expand your horizons? Reach out to join TGS or learn more about upcoming events.
+            Ready to expand your horizons? Reach out to join Telfer Gateway Society or learn more about upcoming events.
           </p>
         </div>
 

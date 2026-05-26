@@ -30,7 +30,7 @@ export const Mission = () => {
             Our Mission
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">
-            TGS exists because <span className="font-semibold text-[#8B1538]">business skills are universal</span>. 
+            Telfer Gateway Society exists because <span className="font-semibold text-[#8B1538]">business skills are universal</span>. 
             We connect Telfer students with industries beyond traditional business sectors, 
             opening doors to engineering firms, tech companies, law practices, and research institutions.
           </p>
@@ -51,7 +51,7 @@ export const Mission = () => {
               <p className="text-lg text-slate-700 leading-relaxed">
                 <span className="font-semibold text-[#8B1538]">Every industry needs business minds.</span> Project managers at engineering firms. 
                 Operations specialists in pharmaceutical companies. Financial analysts at tech startups. 
-                TGS is here to make those connections visible and accessible.
+                Telfer Gateway Society is here to make those connections visible and accessible.
               </p>
             </div>
           </Card>
