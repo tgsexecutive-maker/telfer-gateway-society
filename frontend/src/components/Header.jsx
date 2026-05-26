@@ -31,13 +31,13 @@ export const Header = () => {
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center py-4">
-          {/* Logo - Made Larger */}
+        <div className="flex justify-between items-center py-5 md:py-6">
+          {/* Logo - Made Much Larger */}
           <div className="flex items-center cursor-pointer" onClick={() => scrollToSection('hero')}>
             <img
               src="https://customer-assets.emergentagent.com/job_telfer-bridge/artifacts/8ou8i6z4_tgs-red.png"
               alt="Telfer Gateway Society Logo"
-              className="h-12 sm:h-16 w-auto object-contain"
+              className="h-16 sm:h-20 md:h-24 w-auto object-contain"
             />
           </div>
 
